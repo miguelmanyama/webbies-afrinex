@@ -1,0 +1,31 @@
+import type { RequestStatus } from '@/generated/prisma/enums';
+
+/** Textes de la boîte de réception des demandes (US-160 → US-164). */
+export const inboxCopy = {
+  title: 'Demandes',
+  description: 'Messages envoyés depuis le formulaire du site. Chaque nouvelle demande est aussi envoyée par email à l’adresse Afrinex.',
+  search: 'Nom, entreprise, email…',
+  searchMin: 'Saisissez au moins 2 caractères',
+  status: { NEW: 'Nouveau', HANDLED: 'Traité', ARCHIVED: 'Archivé' } satisfies Record<RequestStatus, string>,
+  tabsLabel: 'Statut des demandes',
+  emptyTab: 'Aucune demande dans cet onglet.',
+  noMatch: 'Aucune demande ne correspond à cette recherche.',
+  selectHint: 'Sélectionnez une demande pour lire le message complet.',
+  received: (company: string, date: string, time: string) => `${company} · reçu le ${date} à ${time}`,
+  yesterday: 'Hier',
+  reply: 'Répondre',
+  call: 'Appeler',
+  markHandled: 'Marquer traité',
+  archive: 'Archiver',
+  handled: 'Demande marquée comme traitée',
+  archived: 'Demande archivée',
+  email: 'Email',
+  phone: 'Téléphone',
+  noPhone: 'Aucun numéro fourni',
+  message: 'Message',
+  page: (page: number, total: number) => `Page ${page} sur ${total}`,
+  previous: 'Précédent',
+  next: 'Suivant',
+  notFound: 'Demande introuvable',
+  transitionRefused: 'Ce changement de statut n’est pas possible',
+} as const;

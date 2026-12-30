@@ -1,0 +1,18 @@
+{
+  "Rules": [
+    {
+      "ID": "uploads-tmp-24h",
+      "Status": "Enabled",
+      "Filter": { "Prefix": "uploads/tmp/" },
+      "Expiration": { "Days": 1 },
+      "AbortIncompleteMultipartUpload": { "DaysAfterInitiation": 1 }
+    },
+    {
+      "ID": "noncurrent-versions-30d",
+      "Status": "Enabled",
+      "Filter": {},
+      "NoncurrentVersionExpiration": { "NoncurrentDays": 30 },
+      "Expiration": { "ExpiredObjectDeleteMarker": true }
+    }
+  ]
+}

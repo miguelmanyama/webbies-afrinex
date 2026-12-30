@@ -1,0 +1,446 @@
+// Afrinex — modèle de données (architecture §3.1).
+// Contenus éditables : `data` (publié) + `draftData` (brouillon) ; JSON validé par zod côté serveur.
+// Contraintes SQL complémentaires (CHECK, index partiel) : voir la migration initiale.
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum Role {
+  ADMIN
+  EDITOR
+  DESIGNER
+}
+
+enum ContentStatus {
+  DRAFT
+  PUBLISHED
+  SCHEDULED
+}
+
+enum SectionKind {
+  HERO
+  CHAPTER
+  PRODUCTS
+  PROJECTS
+  PARTNERS
+  REASONS
+  CONTACT
+  TEXT_MEDIA
+  GRID3
+  QUOTE
+  STATS
+  VIDEO_FULL
+  GALLERY
+}
+
+enum MediaType {
+  IMAGE
+  VIDEO
+  ICON
+  ANIMATION
+  MODEL3D
+}
+
+enum PreviewMode {
+  LIVE
+  FALLBACK
+}
+
+enum CampaignFormat {
+  BANNER
+  FLOATING
+  NONE
+}
+
+enum BadgeKind {
+  PROMO
+  NEW
+}
+
+enum RequestStatus {
+  NEW
+  HANDLED
+  ARCHIVED
+}
+
+enum Lighting {
+  DAWN
+  NOON
+  DUSK
+}
+
+// ── Comptes (tables Better Auth : core + plugins twoFactor, admin ; rateLimit en base) ──
+
+model User {
+  id               String    @id
+  name             String
+  email            String    @unique
+  emailVerified    Boolean   @default(false)
+  image            String?
+  role             Role      @default(EDITOR)
+  twoFactorEnabled Boolean   @default(false)
+  banned           Boolean   @default(false)
+  banReason        String?
+  banExpires       DateTime?
+  createdAt        DateTime  @default(now())
+  updatedAt        DateTime  @updatedAt
+
+  sessions    Session[]
+  accounts    Account[]
+  twoFactor   TwoFactor?
+  auditLogs   AuditLog[]
+  invitations Invitation[]
+}
+
+model Session {
+  id             String   @id
+  expiresAt      DateTime
+  token          String   @unique
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+  ipAddress      String?
+  userAgent      String?
+  userId         String
+  impersonatedBy String?
+  user           User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model Account {
+  id                    String    @id
+  accountId             String
+  providerId            String
+  userId                String
+  accessToken           String?
+  refreshToken          String?
+  idToken               String?
+  accessTokenExpiresAt  DateTime?
+  refreshTokenExpiresAt DateTime?
+  scope                 String?
+  password              String? // hachage scrypt (Better Auth)
+  createdAt             DateTime  @default(now())
+  updatedAt             DateTime  @updatedAt
+  user                  User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model Verification {
+  id         String   @id
+  identifier String
+  value      String
+  expiresAt  DateTime
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@index([identifier])
+}
+
+model TwoFactor {
+  id                      String    @id
+  secret                  String // chiffré par Better Auth
+  backupCodes             String // chiffrés par Better Auth
+  userId                  String    @unique
+  verified                Boolean   @default(true)
+  failedVerificationCount Int       @default(0)
+  lockedUntil             DateTime?
+  user                    User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([secret])
+}
+
+/// Compteurs du rate limiting Better Auth (stockage base, compatible serverless).
+model RateLimit {
+  id          String @id
+  key         String @unique
+  count       Int
+  lastRequest BigInt
+}
+
+model Invitation {
+  id          String    @id @default(cuid())
+  email       String
+  role        Role
+  tokenHash   String    @unique // SHA-256 du jeton (32 octets aléatoires)
+  expiresAt   DateTime // +72 h
+  acceptedAt  DateTime?
+  invitedById String
+  invitedBy   User      @relation(fields: [invitedById], references: [id])
+  createdAt   DateTime  @default(now())
+
+  @@index([email])
+}
+
+// ── Structure de la page ──────────────────────────────────
+
+model Section {
+  id                String             @id @default(cuid())
+  kind              SectionKind
+  position          Int
+  visible           Boolean            @default(true) // masquer ≠ supprimer (R17)
+  data              Json // contenu publié (schéma zod selon kind)
+  draftData         Json?
+  status            ContentStatus      @default(DRAFT)
+  publishAt         DateTime?
+  unpublishAt       DateTime?
+  animationsEnabled Boolean            @default(true)
+  animations        AnimationSetting[]
+  scene             Scene3D?
+  updatedAt         DateTime           @updatedAt
+  /// Constructeur (US-220, US-221) : ordre et visibilité en brouillon, appliqués à la publication de la mise en page.
+  draftPosition          Int?
+  draftVisible           Boolean?
+  /// Éditeur d'animations (US-204) : interrupteur de section en brouillon.
+  draftAnimationsEnabled Boolean?
+
+  @@index([position])
+  @@index([status, publishAt])
+}
+
+model AnimationSetting {
+  id         String  @id @default(cuid())
+  sectionId  String
+  elementKey String // "title", "paragraph", "dots"…
+  preset     String // clé de config/motion/presets.ts
+  params     Json // { duration, delay, intensity, easing } bornés
+  enabled    Boolean @default(true)
+  /// Brouillon { preset, params, enabled } (US-201 CA3, R4) ; les colonnes ci-dessus sont la version publiée.
+  draft      Json?
+  section    Section @relation(fields: [sectionId], references: [id], onDelete: Cascade)
+
+  @@unique([sectionId, elementKey])
+}
+
+// ── Collections ───────────────────────────────────────────
+
+model Product {
+  id            String          @id @default(cuid())
+  position      Int
+  data          Json // name, description, icon, mediaId
+  draftData     Json?
+  status        ContentStatus   @default(DRAFT)
+  badges        CampaignBadge[]
+  updatedAt     DateTime        @updatedAt
+  /// Ordre en brouillon : réordonnancement appliqué à la publication suivante (US-093).
+  draftPosition Int?
+  /// Suppression demandée, appliquée à la publication suivante (US-092).
+  pendingDelete Boolean         @default(false)
+
+  @@index([position])
+}
+
+model Project {
+  id              String        @id @default(cuid())
+  position        Int
+  data            Json // title, client, description, url, year, category
+  /// Brouillon : champs de `data` + `fallbackMediaId` et `previewMode`, appliqués aux colonnes à la publication (R4).
+  draftData       Json?
+  status          ContentStatus @default(DRAFT)
+  previewMode     PreviewMode   @default(FALLBACK) // résultat de frame-check
+  fallbackMediaId String? // requis pour publier (R15)
+  updatedAt       DateTime      @updatedAt
+  draftPosition   Int? // US-115
+  pendingDelete   Boolean       @default(false) // US-114
+
+  @@index([position])
+}
+
+model Partner {
+  id            String        @id @default(cuid())
+  position      Int
+  name          String
+  url           String?
+  logoId        String
+  /// Brouillon { name, url, logoId } (R4), appliqué aux colonnes à la publication.
+  draftData     Json?
+  status        ContentStatus @default(DRAFT)
+  draftPosition Int? // US-103
+  pendingDelete Boolean       @default(false) // US-102
+
+  @@index([position])
+}
+
+model Reason {
+  id            String        @id @default(cuid())
+  position      Int
+  icon          String
+  title         String
+  text          String
+  /// Brouillon { icon, title, text } (R4), appliqué aux colonnes à la publication.
+  draftData     Json?
+  status        ContentStatus @default(DRAFT)
+  draftPosition Int? // US-107
+  pendingDelete Boolean       @default(false) // US-106
+
+  @@index([position])
+}
+
+// ── Médias ────────────────────────────────────────────────
+
+model Media {
+  id           String       @id @default(cuid())
+  type         MediaType
+  key          String       @unique // clé S3 de l'original
+  mime         String
+  bytes        Int
+  width        Int?
+  height       Int?
+  durationMs   Int?
+  /// { "1280w.webp": { key, bytes }, "mobile": { key, bytes }… }
+  variants     Json
+  posterKey    String?
+  /// Statistiques propres au type : triangles et textures d'un GLB (US-215)…
+  meta         Json?
+  alt          String       @default("")
+  name         String       @default("")
+  uploadedById String
+  createdAt    DateTime     @default(now())
+  usages       MediaUsage[]
+
+  @@index([type])
+}
+
+/// Bloque la suppression d'un média utilisé (US-125, US-127).
+model MediaUsage {
+  mediaId    String
+  entityType String // "Section" | "Product" | "Scene3D"…
+  entityId   String
+  field      String
+  media      Media  @relation(fields: [mediaId], references: [id])
+
+  @@id([mediaId, entityType, entityId, field])
+  @@index([entityType, entityId])
+}
+
+// ── Promotions ────────────────────────────────────────────
+
+model Campaign {
+  id          String          @id @default(cuid())
+  name        String
+  format      CampaignFormat
+  text        String?
+  link        String?
+  mediaId     String?
+  accentToken String          @default("accent") // nom de token de la palette, jamais un hex libre
+  themeAccent Boolean         @default(false)
+  startsAt    DateTime
+  endsAt      DateTime // CHECK endsAt > startsAt (migration SQL, R6)
+  enabled     Boolean         @default(true)
+  badges      CampaignBadge[]
+  createdAt   DateTime        @default(now())
+  updatedAt   DateTime        @updatedAt
+
+  @@index([startsAt, endsAt])
+}
+
+model CampaignBadge {
+  campaignId String
+  productId  String
+  kind       BadgeKind
+  campaign   Campaign  @relation(fields: [campaignId], references: [id], onDelete: Cascade)
+  product    Product   @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@id([campaignId, productId])
+}
+
+// ── Design ────────────────────────────────────────────────
+
+model Theme {
+  id        String        @id @default(cuid())
+  name      String
+  tokens    Json // palette (≤ 6), fonts, typeScale, logos, iconSet
+  status    ContentStatus @default(DRAFT)
+  publishAt DateTime?
+  isActive  Boolean       @default(false) // un seul actif (index unique partiel)
+  updatedAt DateTime      @updatedAt
+}
+
+/// Colonnes = scène publiée ; `draftData` = brouillon complet (R4). Une scène publiée a toujours
+/// un modèle et un rendu de secours (CHECK SQL, R12, US-214).
+model Scene3D {
+  id              String        @id @default(cuid())
+  sectionId       String        @unique // chapitre porteur (une scène par chapitre, US-210 CA2)
+  section         Section       @relation(fields: [sectionId], references: [id], onDelete: Cascade)
+  modelMediaId    String?
+  fallbackMediaId String? // obligatoire pour publier (R12)
+  lighting        Lighting      @default(DUSK)
+  cameras         Json          @default("[]") // [{ position, target, fov }] — une vue par étape du parcours
+  followPointer   Boolean       @default(true)
+  deviceTilt      Boolean       @default(true)
+  /// Brouillon { modelMediaId, fallbackMediaId, lighting, cameras, followPointer, deviceTilt }.
+  draftData       Json?
+  status          ContentStatus @default(DRAFT)
+  updatedAt       DateTime      @updatedAt
+}
+
+// ── Leads, réglages, traçabilité ──────────────────────────
+
+model ContactRequest {
+  id        String        @id @default(cuid())
+  name      String
+  company   String
+  email     String
+  phone     String?
+  message   String
+  status    RequestStatus @default(NEW)
+  ipHash    String // SHA-256 salé, jamais l'IP en clair (US-064)
+  createdAt DateTime      @default(now())
+  updatedAt DateTime      @updatedAt
+
+  @@index([status, createdAt])
+}
+
+/// Ligne unique (id = 1).
+model SiteSettings {
+  id           Int     @id @default(1)
+  contactEmail String
+  phone        String
+  whatsapp     String?
+  address      String
+  seo          Json // title, description, ogImageId
+  notifyEmail  String // destinataire des nouvelles demandes (US-165)
+}
+
+model Version {
+  id           Int      @id @default(autoincrement()) // v1, v2…
+  snapshot     Json // projection publique complète du site
+  summary      String
+  authorId     String? // null = Système (tâche planifiée)
+  restoredFrom Int?
+  pageBytes    Int // poids calculé (budget perf, US-242)
+  createdAt    DateTime @default(now())
+
+  @@index([createdAt])
+}
+
+/// Journal d'activité : ajout seul (R18).
+model AuditLog {
+  id         String   @id @default(cuid())
+  userId     String? // null = Système
+  action     String // PUBLISH, DRAFT, SCHEDULE, RESTORE, USER_INVITE…
+  entityType String
+  entityId   String
+  meta       Json?
+  createdAt  DateTime @default(now())
+  user       User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@index([createdAt])
+  @@index([userId, createdAt])
+  @@index([entityType, entityId])
+}
+
+/// Limiteur maison (formulaire de contact) : une ligne par tentative, fenêtre glissante.
+model RateLimitHit {
+  id  String   @id @default(cuid())
+  key String
+  at  DateTime @default(now())
+
+  @@index([key, at])
+}

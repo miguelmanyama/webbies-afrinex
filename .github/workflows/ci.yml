@@ -1,0 +1,103 @@
+# Intégration continue (étape 24) : qualité, tests unitaires, E2E, Lighthouse, audit des dépendances.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  NODE_VERSION: '22'
+  NEXT_TELEMETRY_DISABLED: '1'
+  # Valeurs de test uniquement (aucun secret réel en CI).
+  DATABASE_URL: postgresql://afrinex:afrinex@localhost:5432/afrinex
+  BETTER_AUTH_SECRET: ci-only-secret-ci-only-secret-ci-only-secret
+  BETTER_AUTH_URL: http://localhost:3000
+  NEXT_PUBLIC_SITE_URL: http://localhost:3000
+  S3_BUCKET: afrinex-ci
+  S3_REGION: eu-west-3
+  S3_ENDPOINT: http://localhost:9000
+  AWS_ACCESS_KEY_ID: ci
+  AWS_SECRET_ACCESS_KEY: ci-secret
+  MEDIA_CDN_URL: http://localhost:9000/afrinex-ci
+  NEXT_PUBLIC_MEDIA_CDN_URL: http://localhost:9000/afrinex-ci
+  SMTP_HOST: localhost
+  SMTP_PORT: '1025'
+  MAIL_FROM: Afrinex CI <ci@afrinex.test>
+  CRON_SECRET: ci-only-cron-secret-ci-only-cron-secret
+  IP_HASH_SALT: ci-only-ip-salt-123
+  SEED_ADMIN_EMAIL: admin@ci.afrinex.test
+  SEED_ADMIN_PASSWORD: ci-admin-password-2026!
+
+jobs:
+  quality:
+    name: Lint, types, tests unitaires
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - name: Aucun code hexadécimal dans les composants (R20, tokens du thème)
+        run: npm run check:hex
+      - name: Vitest + couverture (≥ 90 % sur core/)
+        run: npm run test:coverage
+      - name: Audit des dépendances
+        run: npm audit --omit=dev --audit-level=high
+
+  e2e:
+    name: Playwright + Lighthouse
+    runs-on: ubuntu-latest
+    needs: quality
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: afrinex
+          POSTGRES_PASSWORD: afrinex
+          POSTGRES_DB: afrinex
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U afrinex -d afrinex"
+          --health-interval 5s --health-timeout 3s --health-retries 10
+      mailpit:
+        image: axllent/mailpit:latest
+        ports: ['1025:1025']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+      - run: npm ci
+      - name: Base de test
+        run: |
+          npx prisma migrate deploy
+          npm run db:seed
+          npm run e2e:seed
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - name: Tests de bout en bout
+        run: npx playwright test
+      - name: Lighthouse mobile (perf ≥ 75, a11y ≥ 95)
+        run: npx --yes @lhci/cli@0.15.x autorun --config=tests/lighthouse/lighthouserc.json
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: rapports-e2e
+          path: |
+            playwright-report/
+            test-results/
+            .lighthouseci/
+          retention-days: 7

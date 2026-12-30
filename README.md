@@ -1,36 +1,27 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Afrinex — site narratif et CMS
 
-## Getting Started
+Next.js 16 (App Router, Cache Components) · Prisma 7 / PostgreSQL · Better Auth · S3 · Nodemailer.
+Architecture : `../specs/AFRINEX_ARCHITECTURE.md` · plan : `../_plans/afrinex_site_et_cms.md`.
 
-First, run the development server:
+## Démarrage local
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install                 # génère aussi le client Prisma (postinstall)
+cp .env.example .env        # puis remplacer les secrets « change-me »
+docker compose up -d        # Postgres 16, Mailpit (http://localhost:8025), MinIO (http://localhost:9001)
+npm run db:deploy           # applique les migrations
+npm run db:seed             # admin initial (SEED_ADMIN_*), thème, sections, arguments, réglages
+npm run dev                 # http://localhost:3000 et http://localhost:3000/cms
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+À la première connexion, l'administrateur seedé est redirigé vers `/cms/configurer-2fa` (2FA obligatoire).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Commandes
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Commande | Rôle |
+|---|---|
+| `npm run db:migrate` | Nouvelle migration en développement |
+| `npm run db:studio` | Explorer la base |
+| `npm run test` | Vitest |
+| `npm run typecheck` | Types de routes + `tsc` |
+| `npm run lint` · `npm run check:hex` | ESLint · aucun hex dans composants/features |

@@ -1,0 +1,27 @@
+# AWS Amplify Hosting — build du CMS + site public (Next.js 16, SSR, plateforme WEB_COMPUTE).
+# Variables et secrets : console Amplify (voir infra/README.md § 3). Node 22 imposé ci-dessous.
+version: 1
+frontend:
+  phases:
+    preBuild:
+      commands:
+        - nvm install 22 && nvm use 22
+        - node --version
+        # `postinstall` lance `prisma generate` et copie le moteur WASM Lottie dans public/lottie.
+        - npm ci
+        # Migrations appliquées avant le build, en connexion directe (pas via RDS Proxy : voir infra/README.md § 4).
+        - DATABASE_URL="$DATABASE_URL_MIGRATE" npx prisma migrate deploy
+    build:
+      commands:
+        # Les fonctions SSR ne reçoivent pas d'office les variables Amplify : elles sont recopiées dans .env.production.
+        - env | grep -E '^(DATABASE_URL|BETTER_AUTH_|S3_|MEDIA_CDN_URL|NEXT_PUBLIC_|SMTP_|MAIL_FROM|CRON_SECRET|IP_HASH_SALT)=' | grep -v '^DATABASE_URL_MIGRATE=' >> .env.production
+        - npx prisma generate
+        - npm run build
+  artifacts:
+    baseDirectory: .next
+    files:
+      - '**/*'
+  cache:
+    paths:
+      - .next/cache/**/*
+      - node_modules/**/*

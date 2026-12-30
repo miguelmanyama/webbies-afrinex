@@ -1,0 +1,12 @@
+{
+  "CORSRules": [
+    {
+      "ID": "cms-presigned-put",
+      "AllowedOrigins": ["https://cms.example.com"],
+      "AllowedMethods": ["PUT"],
+      "AllowedHeaders": ["content-type", "content-length"],
+      "ExposeHeaders": ["ETag"],
+      "MaxAgeSeconds": 3000
+    }
+  ]
+}

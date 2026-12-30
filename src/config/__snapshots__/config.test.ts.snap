@@ -1,0 +1,114 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`permissions (R3, US-025) > matrice affichée = matrice appliquée (US-026) 1`] = `
+[
+  {
+    "domain": "dashboard",
+    "label": "Tableau de bord",
+    "roles": {
+      "ADMIN": true,
+      "DESIGNER": true,
+      "EDITOR": true,
+    },
+  },
+  {
+    "domain": "content",
+    "label": "Contenus (sections, produits, projets, partenaires, arguments)",
+    "roles": {
+      "ADMIN": true,
+      "DESIGNER": false,
+      "EDITOR": true,
+    },
+  },
+  {
+    "domain": "media",
+    "label": "Médiathèque",
+    "roles": {
+      "ADMIN": true,
+      "DESIGNER": true,
+      "EDITOR": true,
+    },
+  },
+  {
+    "domain": "calendar",
+    "label": "Calendrier",
+    "roles": {
+      "ADMIN": true,
+      "DESIGNER": true,
+      "EDITOR": true,
+    },
+  },
+  {
+    "domain": "campaigns",
+    "label": "Promotions et campagnes",
+    "roles": {
+      "ADMIN": true,
+      "DESIGNER": false,
+      "EDITOR": true,
+    },
+  },
+  {
+    "domain": "requests",
+    "label": "Demandes de contact",
+    "roles": {
+      "ADMIN": true,
+      "DESIGNER": false,
+      "EDITOR": true,
+    },
+  },
+  {
+    "domain": "theme",
+    "label": "Thème",
+    "roles": {
+      "ADMIN": true,
+      "DESIGNER": true,
+      "EDITOR": false,
+    },
+  },
+  {
+    "domain": "animations",
+    "label": "Animations",
+    "roles": {
+      "ADMIN": true,
+      "DESIGNER": true,
+      "EDITOR": false,
+    },
+  },
+  {
+    "domain": "scenes",
+    "label": "Scènes 3D",
+    "roles": {
+      "ADMIN": true,
+      "DESIGNER": true,
+      "EDITOR": false,
+    },
+  },
+  {
+    "domain": "builder",
+    "label": "Constructeur de sections",
+    "roles": {
+      "ADMIN": true,
+      "DESIGNER": true,
+      "EDITOR": false,
+    },
+  },
+  {
+    "domain": "users",
+    "label": "Utilisateurs et rôles",
+    "roles": {
+      "ADMIN": true,
+      "DESIGNER": false,
+      "EDITOR": false,
+    },
+  },
+  {
+    "domain": "history",
+    "label": "Historique et journal",
+    "roles": {
+      "ADMIN": true,
+      "DESIGNER": false,
+      "EDITOR": false,
+    },
+  },
+]
+`;

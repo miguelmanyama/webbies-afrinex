@@ -1,0 +1,37 @@
+/** Textes communs aux écrans de collections (produits, projets, partenaires, arguments). */
+export const collectionsCopy = {
+  modified: 'Modifié',
+  pendingDelete: 'Suppression à publier',
+  newItem: 'Nouveau · non publié',
+  orderPending: 'Nouvel ordre enregistré — visible sur le site après publication.',
+  publishOrder: 'Publier l’ordre',
+  discardOrder: 'Rétablir l’ordre publié',
+  orderDiscarded: 'Ordre publié rétabli',
+  reordered: 'Ordre enregistré en brouillon',
+
+  save: 'Enregistrer',
+  saved: 'Brouillon enregistré — publiez pour le rendre visible sur le site',
+  created: 'Ajouté en brouillon, en dernière position',
+  publish: 'Publier',
+  publishDelete: 'Publier la suppression',
+  discard: 'Annuler les modifications',
+  discardTitle: 'Annuler les modifications ?',
+  discardBody: 'Le brouillon sera supprimé et le contenu publié réaffiché. Le site public ne change pas.',
+  discarded: 'Modifications annulées',
+  delete: 'Supprimer',
+  cancelDelete: 'Annuler la suppression',
+  deleteCancelled: 'Suppression annulée',
+  deleteTitle: (name: string) => `Supprimer « ${name} » ?`,
+  deleteBodyPublished: 'L’élément sera retiré du site à la publication suivante. Il reste consultable dans l’historique des versions.',
+  deleteBodyDraft: 'Cet élément n’a jamais été publié : il sera supprimé définitivement.',
+  deletedNow: 'Élément supprimé',
+  deletePending: 'Suppression enregistrée — elle sera appliquée à la publication suivante',
+  close: 'Fermer',
+  edit: 'Modifier',
+
+  icon: 'Icône',
+  iconHint: 'Bibliothèque d’icônes du site',
+  iconLabel: (name: string) => `Icône ${name}`,
+
+  listChanged: 'La liste a changé entre-temps : rechargez la page puis recommencez',
+} as const;

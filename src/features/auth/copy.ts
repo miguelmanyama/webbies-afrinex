@@ -1,0 +1,77 @@
+/** Textes de l'authentification CMS. Les messages imposés par les user stories sont repris mot pour mot. */
+export const authCopy = {
+  // US-010
+  loginTitle: 'Bon retour.',
+  loginIntro: "Connectez-vous à l'espace d'édition Afrinex.",
+  email: 'Email',
+  password: 'Mot de passe',
+  forgotLink: 'Mot de passe oublié ?',
+  continue: 'Continuer',
+  invalidCredentials: 'Email ou mot de passe incorrect',
+  locked: 'Trop de tentatives. Pour votre sécurité, la connexion est bloquée pendant 15 minutes.',
+  deactivated: 'Ce compte a été désactivé. Contactez un administrateur.',
+
+  // US-011
+  verifyTitle: 'Code de vérification',
+  verifyIntro: "Saisissez le code à 6 chiffres affiché dans votre application d'authentification.",
+  backupTitle: 'Code de secours',
+  backupIntro: "Saisissez l'un de vos 10 codes de secours. Chaque code ne sert qu'une fois.",
+  backupLabel: 'Code de secours',
+  useBackup: 'Utiliser un code de secours',
+  useTotp: "Utiliser l'application d'authentification",
+  trustDevice: 'Faire confiance à cet appareil 30 jours',
+  verify: 'Vérifier',
+  wrongCode: 'Code incorrect',
+  verifyLocked: 'Trop de codes incorrects. La vérification est bloquée pendant 15 minutes.',
+  verifyExpired: 'La vérification a expiré. Reconnectez-vous.',
+
+  // US-012
+  setupTitle: 'Activez la double authentification',
+  setupIntroAdmin: 'Obligatoire pour les administrateurs : protégez le compte qui a tous les droits sur le site.',
+  setupIntro: 'Recommandée : un code à usage unique protège votre compte même si votre mot de passe fuit.',
+  setupPasswordStep: 'Confirmez votre mot de passe pour commencer.',
+  setupStart: 'Générer le QR code',
+  setupScan: "Scannez ce QR code avec votre application d'authentification (Google Authenticator, Microsoft Authenticator, 1Password…).",
+  setupManual: 'Ou saisissez cette clé :',
+  setupCodes: 'Codes de secours',
+  setupCodesHint: 'Conservez-les en lieu sûr : ils ne seront plus affichés. Chacun ne sert qu’une fois.',
+  copy: 'Copier',
+  copied: 'Copié',
+  setupConfirm: 'Saisissez le premier code affiché par l’application pour terminer.',
+  setupDone: 'Double authentification activée',
+  later: 'Plus tard',
+  adminCannotDisable2fa: 'Un administrateur ne peut pas désactiver sa double authentification',
+
+  // US-014
+  forgotTitle: 'Mot de passe oublié',
+  forgotIntro: 'Indiquez votre email, nous vous envoyons un lien de réinitialisation.',
+  sendLink: 'Envoyer le lien',
+  sentTitle: 'Vérifiez votre boîte mail',
+  sent: (email: string) => `Si un compte existe pour ${email}, un lien valable 30 minutes vient d'être envoyé.`,
+  resend: 'Renvoyer',
+  resendIn: (s: number) => `Renvoyer dans ${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`,
+  tooManyResets: 'Trop de demandes. Réessayez dans une heure.',
+  backToLogin: 'Retour à la connexion',
+
+  // US-015
+  resetTitle: 'Choisissez un nouveau mot de passe',
+  newPassword: 'Nouveau mot de passe',
+  confirmPassword: 'Confirmer',
+  save: 'Enregistrer',
+  minLength: '12 caractères minimum',
+  mismatch: 'Les deux mots de passe ne correspondent pas',
+  passwordHint: '12 caractères minimum, chiffres et symboles recommandés',
+  strength: ['', 'Faible', 'Moyen', 'Bon', 'Robuste'] as const,
+  linkInvalid: 'Ce lien est expiré ou a déjà été utilisé.',
+  requestNewLink: 'Demander un nouveau lien',
+  resetDone: 'Mot de passe modifié. Connectez-vous avec votre nouveau mot de passe.',
+  passwordCompromised: 'Ce mot de passe figure dans des fuites de données connues. Choisissez-en un autre.',
+
+  // Commun
+  required: 'Ce champ est obligatoire',
+  invalidEmail: 'Adresse email incomplète (ex. nom@domaine.cm)',
+  network: 'Connexion impossible, vérifiez votre réseau et réessayez.',
+  unexpected: 'Une erreur inattendue est survenue. Réessayez.',
+  stepLabel: (n: number) => `Étape ${n} sur 2`,
+  signOut: 'Déconnexion',
+} as const;

@@ -1,0 +1,50 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`matrice des permissions (US-026) > générée depuis config/permissions.ts 1`] = `
+[
+  [
+    "Contenus, produits, projets, partenaires",
+    "content",
+  ],
+  [
+    "Médiathèque et calendrier",
+    "media",
+  ],
+  [
+    "Médiathèque et calendrier",
+    "calendar",
+  ],
+  [
+    "Promotions, campagnes, demandes",
+    "campaigns",
+  ],
+  [
+    "Promotions, campagnes, demandes",
+    "requests",
+  ],
+  [
+    "Thème, animations, scènes 3D, constructeur",
+    "theme",
+  ],
+  [
+    "Thème, animations, scènes 3D, constructeur",
+    "animations",
+  ],
+  [
+    "Thème, animations, scènes 3D, constructeur",
+    "scenes",
+  ],
+  [
+    "Thème, animations, scènes 3D, constructeur",
+    "builder",
+  ],
+  [
+    "Utilisateurs, historique, journal",
+    "users",
+  ],
+  [
+    "Utilisateurs, historique, journal",
+    "history",
+  ],
+]
+`;

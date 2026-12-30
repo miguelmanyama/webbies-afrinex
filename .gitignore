@@ -39,3 +39,16 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Afrinex
+!.env.example
+/src/generated/
+/playwright-report/
+/test-results/
+/.lighthouseci/
+
+# Moteur dotLottie copié au postinstall
+/public/lottie/
+/tests/e2e/.auth/
+/test-results/
+/.lighthouseci/
