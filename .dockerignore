@@ -11,3 +11,7 @@ tests
 !.env.example
 *.tsbuildinfo
 public/lottie
+**/*.test.ts
+**/*.test.tsx
+vitest.config.mts
+playwright.config.ts
