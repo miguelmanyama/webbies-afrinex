@@ -7,7 +7,7 @@
  * N'importe pas `src/server/*` (protégé par `server-only`) : client Prisma local au script.
  */
 import { PrismaPg } from '@prisma/adapter-pg';
-import { generateId } from 'better-auth';
+import { randomBytes } from 'node:crypto';
 import { hashPassword } from 'better-auth/crypto';
 import { PrismaClient, type Prisma } from '../src/generated/prisma/client';
 import { defaultTheme } from '../src/config/theme/default-theme';
@@ -17,6 +17,18 @@ function required(name: string): string {
   const value = process.env[name];
   if (!value) throw new Error(`Variable d'environnement manquante pour le seed : ${name}`);
   return value;
+}
+
+/** Identifiant aléatoire (32 caractères alphanumériques, format de Better Auth). Pas d'import de better-auth : le seed est empaqueté par esbuild pour la production, qui perd ce réexport. */
+const ALPHABET = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+function generateId(size = 32): string {
+  const bytes = randomBytes(size * 2);
+  let id = '';
+  for (const b of bytes) {
+    if (b < 248) id += ALPHABET[b % 62];
+    if (id.length === size) break;
+  }
+  return id.length === size ? id : generateId(size);
 }
 
 const db = new PrismaClient({ adapter: new PrismaPg({ connectionString: required('DATABASE_URL') }) });
