@@ -1,0 +1,7 @@
+[Unit]
+Description=Afrinex — tick planifié (publications programmées)
+After=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/opt/afrinex/cron-tick.sh

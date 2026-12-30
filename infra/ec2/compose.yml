@@ -1,0 +1,28 @@
+# /opt/afrinex/compose.yml — Afrinex sur l'hôte EC2 partagé avec OneCollect.
+# Rejoint le réseau Docker de OneCollect pour que son Caddy puisse joindre `afrinex-web:3000`.
+name: afrinex
+services:
+  web:
+    image: ${AFRINEX_IMAGE}
+    container_name: afrinex-web
+    restart: always
+    env_file: ./app.env
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+      HOSTNAME: 0.0.0.0
+      RUN_MIGRATIONS: "true"
+      # Hôte de 1 Go partagé : tas plafonné, conteneur plafonné.
+      NODE_OPTIONS: --max-old-space-size=224
+    expose: ["3000"]
+    mem_limit: 320m
+    memswap_limit: 512m
+    networks: [onecollect]
+    logging:
+      driver: awslogs
+      options: { awslogs-region: eu-north-1, awslogs-group: afrinex/prod/web, awslogs-create-group: "true" }
+
+networks:
+  onecollect:
+    name: onecollect_default
+    external: true

@@ -106,3 +106,33 @@ export async function deletePrefix(prefix: string): Promise<number> {
   } while (token);
   return deleted;
 }
+
+export type ObjectStream = {
+  status: 200 | 206 | 304;
+  body: ReadableStream | null;
+  headers: Record<string, string>;
+};
+
+/**
+ * Lecture en flux pour la route `/media/*` (sans CloudFront) : requêtes partielles (`Range`, vidéos)
+ * et revalidation (`If-None-Match`) transmises à S3. `null` si l'objet n'existe pas.
+ */
+export async function getObjectStream(key: string, opts: { range?: string | null; ifNoneMatch?: string | null }): Promise<ObjectStream | null> {
+  try {
+    const res = await client().send(
+      new GetObjectCommand({ Bucket: env.S3_BUCKET, Key: key, Range: opts.range ?? undefined, IfNoneMatch: opts.ifNoneMatch ?? undefined }),
+    );
+    const headers: Record<string, string> = { 'accept-ranges': 'bytes' };
+    if (res.ContentType) headers['content-type'] = res.ContentType;
+    if (res.ContentLength !== undefined) headers['content-length'] = String(res.ContentLength);
+    if (res.ContentRange) headers['content-range'] = res.ContentRange;
+    if (res.ETag) headers.etag = res.ETag;
+    if (res.LastModified) headers['last-modified'] = res.LastModified.toUTCString();
+    return { status: res.ContentRange ? 206 : 200, body: res.Body?.transformToWebStream() ?? null, headers };
+  } catch (error) {
+    const e = error as { name?: string; $metadata?: { httpStatusCode?: number } };
+    if (e.$metadata?.httpStatusCode === 304) return { status: 304, body: null, headers: {} };
+    if (e.name === 'NoSuchKey' || e.name === 'NotFound' || e.$metadata?.httpStatusCode === 404) return null;
+    throw error;
+  }
+}

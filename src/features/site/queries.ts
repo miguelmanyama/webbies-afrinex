@@ -190,8 +190,12 @@ function toSettings(row: { contactEmail: string; phone: string; whatsapp: string
 
 /** Une base indisponible ne doit pas casser le développement local ; en production l'erreur remonte. */
 function onReadError(scope: string, error: unknown): void {
-  console.error(`[site] lecture ${scope} impossible`, error);
-  if (process.env.NODE_ENV === 'production') throw error;
+  // Au build (image Docker, aucune base joignable), le prérendu reçoit le repli ; le cache `minutes`
+  // le remplace par les vraies données dès l'exécution. En production, l'erreur remonte pour ne
+  // jamais mettre en cache un repli.
+  const building = process.env.NEXT_PHASE === 'phase-production-build';
+  if (!building) console.error(`[site] lecture ${scope} impossible`, error);
+  if (process.env.NODE_ENV === 'production' && !building) throw error;
 }
 
 // ── Campagne active (R5) ─────────────────────────────────────────────

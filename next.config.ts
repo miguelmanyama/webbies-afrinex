@@ -5,6 +5,8 @@ const nextConfig: NextConfig = {
   experimental: {
     agentFeedback: true,
   },
+  // Image Docker autonome (EC2 + Caddy) : seuls les fichiers nécessaires au serveur sont copiés.
+  output: "standalone",
   cacheComponents: true,
   // Variantes AVIF/WebP pré-générées sur CloudFront : l'optimiseur d'images de Next n'est pas utilisé.
   images: {

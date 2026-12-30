@@ -4,8 +4,8 @@ import { PrismaClient, type Prisma } from '@/generated/prisma/client';
 import { env } from '@/core/env';
 
 /**
- * Singleton Prisma (adapter `pg`). En production, `DATABASE_URL` pointe sur RDS Proxy :
- * le pool reste petit (5) car chaque instance Amplify ouvre le sien.
+ * Singleton Prisma (adapter `pg`). En production, `DATABASE_URL` pointe sur l'instance RDS partagée avec
+ * OneCollect (`sslmode=verify-full`, CA RDS via NODE_EXTRA_CA_CERTS) : pool limité à 5 connexions.
  */
 const g = globalThis as unknown as { prisma?: PrismaClient };
 

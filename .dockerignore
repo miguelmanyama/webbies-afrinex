@@ -1,0 +1,13 @@
+.git
+.github
+node_modules
+.next
+coverage
+playwright-report
+test-results
+tests
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+public/lottie
