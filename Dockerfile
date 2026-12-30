@@ -28,6 +28,10 @@ ENV NEXT_TELEMETRY_DISABLED=1 \
     CRON_SECRET=build-only-cron-secret-build-only-cron \
     IP_HASH_SALT=build-only-salt-123
 RUN npm run build
+# Seed en un seul fichier (aucun tsx en production) : docker exec afrinex-web node /app/migrate/seed.mjs
+RUN npx esbuild prisma/seed.ts --bundle --platform=node --format=esm --target=node22 --outfile=/app/seed.mjs \
+      --external:pg-native --log-level=warning \
+      --banner:js="import{createRequire}from'module';const require=createRequire(import.meta.url);"
 
 # CLI Prisma seul (migrations au démarrage), sans les dépendances de développement de l'app.
 FROM node:22-alpine AS migrate
@@ -50,6 +54,7 @@ COPY --from=build --chown=app:app /app/assets ./assets
 COPY --from=migrate --chown=app:app /migrate/node_modules ./migrate/node_modules
 COPY --chown=app:app prisma ./migrate/prisma
 COPY --chown=app:app prisma.config.ts ./migrate/prisma.config.ts
+COPY --from=build --chown=app:app /app/seed.mjs ./migrate/seed.mjs
 COPY --chmod=755 infra/ec2/docker-entrypoint.sh /usr/local/bin/docker-entrypoint.sh
 USER app
 EXPOSE 3000
