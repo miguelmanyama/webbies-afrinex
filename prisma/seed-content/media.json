@@ -1,0 +1,1489 @@
+{
+  "model-origine": {
+    "id": "md01a1e190d8228b82f5cb422",
+    "type": "MODEL3D",
+    "key": "media/models/md01a1e190d8228b82f5cb422.glb",
+    "mime": "model/gltf-binary",
+    "bytes": 4613188,
+    "width": null,
+    "height": null,
+    "durationMs": null,
+    "variants": {},
+    "posterKey": null,
+    "meta": {
+      "triangles": 40802,
+      "textures": 0
+    },
+    "alt": "",
+    "name": "scene-origine.glb",
+    "createdAt": "2026-12-30T03:29:48.482Z"
+  },
+  "fallback-origine": {
+    "id": "m58c639b0a3ac421c11a3cf72",
+    "type": "IMAGE",
+    "key": "media/images/2026/m58c639b0a3ac421c11a3cf72/original.jpg",
+    "mime": "image/jpeg",
+    "bytes": 307923,
+    "width": 2560,
+    "height": 1440,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/m58c639b0a3ac421c11a3cf72/640w.avif",
+        "bytes": 5299
+      },
+      "640w.webp": {
+        "key": "media/images/2026/m58c639b0a3ac421c11a3cf72/640w.webp",
+        "bytes": 5842
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/m58c639b0a3ac421c11a3cf72/1280w.avif",
+        "bytes": 12936
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/m58c639b0a3ac421c11a3cf72/1280w.webp",
+        "bytes": 15666
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/m58c639b0a3ac421c11a3cf72/2560w.avif",
+        "bytes": 29571
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/m58c639b0a3ac421c11a3cf72/2560w.webp",
+        "bytes": 42888
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Relief du littoral camerounais, Douala et Yaoundé illuminées et reliées par des routes de lumière",
+    "name": "scene-origine.jpg",
+    "createdAt": "2026-12-30T04:42:53.252Z"
+  },
+  "view-origine-1": {
+    "id": "m2af1dc6be2fbb9a42c60f2c9",
+    "type": "IMAGE",
+    "key": "media/images/2026/m2af1dc6be2fbb9a42c60f2c9/original.jpg",
+    "mime": "image/jpeg",
+    "bytes": 243247,
+    "width": 2560,
+    "height": 1440,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/m2af1dc6be2fbb9a42c60f2c9/640w.avif",
+        "bytes": 4336
+      },
+      "640w.webp": {
+        "key": "media/images/2026/m2af1dc6be2fbb9a42c60f2c9/640w.webp",
+        "bytes": 5400
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/m2af1dc6be2fbb9a42c60f2c9/1280w.avif",
+        "bytes": 10153
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/m2af1dc6be2fbb9a42c60f2c9/1280w.webp",
+        "bytes": 13178
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/m2af1dc6be2fbb9a42c60f2c9/2560w.avif",
+        "bytes": 25378
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/m2af1dc6be2fbb9a42c60f2c9/2560w.webp",
+        "bytes": 36182
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Relief du littoral camerounais, Douala et Yaoundé illuminées et reliées par des routes de lumière",
+    "name": "vue-origine-1.jpg",
+    "createdAt": "2026-12-30T04:43:18.650Z"
+  },
+  "view-origine-2": {
+    "id": "m9d4cc77f8873568a5fefe7a0",
+    "type": "IMAGE",
+    "key": "media/images/2026/m9d4cc77f8873568a5fefe7a0/original.jpg",
+    "mime": "image/jpeg",
+    "bytes": 331819,
+    "width": 2560,
+    "height": 1440,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/m9d4cc77f8873568a5fefe7a0/640w.avif",
+        "bytes": 6139
+      },
+      "640w.webp": {
+        "key": "media/images/2026/m9d4cc77f8873568a5fefe7a0/640w.webp",
+        "bytes": 7218
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/m9d4cc77f8873568a5fefe7a0/1280w.avif",
+        "bytes": 14936
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/m9d4cc77f8873568a5fefe7a0/1280w.webp",
+        "bytes": 17674
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/m9d4cc77f8873568a5fefe7a0/2560w.avif",
+        "bytes": 36414
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/m9d4cc77f8873568a5fefe7a0/2560w.webp",
+        "bytes": 48084
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Relief du littoral camerounais, Douala et Yaoundé illuminées et reliées par des routes de lumière",
+    "name": "vue-origine-2.jpg",
+    "createdAt": "2026-12-30T04:43:35.964Z"
+  },
+  "model-vision": {
+    "id": "mfe0b10dfcb1f3daacebf4871",
+    "type": "MODEL3D",
+    "key": "media/models/mfe0b10dfcb1f3daacebf4871.glb",
+    "mime": "model/gltf-binary",
+    "bytes": 2480312,
+    "width": null,
+    "height": null,
+    "durationMs": null,
+    "variants": {},
+    "posterKey": null,
+    "meta": {
+      "triangles": 34270,
+      "textures": 0
+    },
+    "alt": "",
+    "name": "scene-vision.glb",
+    "createdAt": "2026-12-30T04:43:59.696Z"
+  },
+  "fallback-vision": {
+    "id": "m573c421f2152b661256f5794",
+    "type": "IMAGE",
+    "key": "media/images/2026/m573c421f2152b661256f5794/original.jpg",
+    "mime": "image/jpeg",
+    "bytes": 416362,
+    "width": 2560,
+    "height": 1440,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/m573c421f2152b661256f5794/640w.avif",
+        "bytes": 8489
+      },
+      "640w.webp": {
+        "key": "media/images/2026/m573c421f2152b661256f5794/640w.webp",
+        "bytes": 11104
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/m573c421f2152b661256f5794/1280w.avif",
+        "bytes": 24500
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/m573c421f2152b661256f5794/1280w.webp",
+        "bytes": 31026
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/m573c421f2152b661256f5794/2560w.avif",
+        "bytes": 62012
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/m573c421f2152b661256f5794/2560w.webp",
+        "bytes": 90104
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Constellation d’entreprises reliées autour d’une plateforme commune",
+    "name": "scene-vision.jpg",
+    "createdAt": "2026-12-30T04:44:33.439Z"
+  },
+  "view-vision-1": {
+    "id": "m6ca028237b91391b0f40f805",
+    "type": "IMAGE",
+    "key": "media/images/2026/m6ca028237b91391b0f40f805/original.jpg",
+    "mime": "image/jpeg",
+    "bytes": 630825,
+    "width": 2560,
+    "height": 1440,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/m6ca028237b91391b0f40f805/640w.avif",
+        "bytes": 14495
+      },
+      "640w.webp": {
+        "key": "media/images/2026/m6ca028237b91391b0f40f805/640w.webp",
+        "bytes": 18982
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/m6ca028237b91391b0f40f805/1280w.avif",
+        "bytes": 36053
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/m6ca028237b91391b0f40f805/1280w.webp",
+        "bytes": 47978
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/m6ca028237b91391b0f40f805/2560w.avif",
+        "bytes": 93041
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/m6ca028237b91391b0f40f805/2560w.webp",
+        "bytes": 131882
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Constellation d’entreprises reliées autour d’une plateforme commune",
+    "name": "vue-vision-1.jpg",
+    "createdAt": "2026-12-30T04:45:01.356Z"
+  },
+  "view-vision-2": {
+    "id": "m423eea39ab30be56901f69cf",
+    "type": "IMAGE",
+    "key": "media/images/2026/m423eea39ab30be56901f69cf/original.jpg",
+    "mime": "image/jpeg",
+    "bytes": 539013,
+    "width": 2560,
+    "height": 1440,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/m423eea39ab30be56901f69cf/640w.avif",
+        "bytes": 13217
+      },
+      "640w.webp": {
+        "key": "media/images/2026/m423eea39ab30be56901f69cf/640w.webp",
+        "bytes": 16058
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/m423eea39ab30be56901f69cf/1280w.avif",
+        "bytes": 28430
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/m423eea39ab30be56901f69cf/1280w.webp",
+        "bytes": 36994
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/m423eea39ab30be56901f69cf/2560w.avif",
+        "bytes": 73587
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/m423eea39ab30be56901f69cf/2560w.webp",
+        "bytes": 100146
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Constellation d’entreprises reliées autour d’une plateforme commune",
+    "name": "vue-vision-2.jpg",
+    "createdAt": "2026-12-30T04:45:37.558Z"
+  },
+  "model-produits": {
+    "id": "m346de9e98bc4a5d5ed258086",
+    "type": "MODEL3D",
+    "key": "media/models/m346de9e98bc4a5d5ed258086.glb",
+    "mime": "model/gltf-binary",
+    "bytes": 729752,
+    "width": null,
+    "height": null,
+    "durationMs": null,
+    "variants": {},
+    "posterKey": null,
+    "meta": {
+      "triangles": 8640,
+      "textures": 0
+    },
+    "alt": "",
+    "name": "scene-produits.glb",
+    "createdAt": "2026-12-30T03:31:58.577Z"
+  },
+  "fallback-produits": {
+    "id": "m9e2781c3d99459a22fa68817",
+    "type": "IMAGE",
+    "key": "media/images/2026/m9e2781c3d99459a22fa68817/original.jpg",
+    "mime": "image/jpeg",
+    "bytes": 249713,
+    "width": 2560,
+    "height": 1440,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/m9e2781c3d99459a22fa68817/640w.avif",
+        "bytes": 4043
+      },
+      "640w.webp": {
+        "key": "media/images/2026/m9e2781c3d99459a22fa68817/640w.webp",
+        "bytes": 4390
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/m9e2781c3d99459a22fa68817/1280w.avif",
+        "bytes": 8778
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/m9e2781c3d99459a22fa68817/1280w.webp",
+        "bytes": 11316
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/m9e2781c3d99459a22fa68817/2560w.avif",
+        "bytes": 21192
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/m9e2781c3d99459a22fa68817/2560w.webp",
+        "bytes": 31864
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Quatre monolithes de lumière, un par solution Afrinex",
+    "name": "scene-produits.jpg",
+    "createdAt": "2026-12-30T04:46:15.510Z"
+  },
+  "view-produits-1": {
+    "id": "mca907b3ad75281f841747443",
+    "type": "IMAGE",
+    "key": "media/images/2026/mca907b3ad75281f841747443/original.jpg",
+    "mime": "image/jpeg",
+    "bytes": 239967,
+    "width": 2560,
+    "height": 1440,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/mca907b3ad75281f841747443/640w.avif",
+        "bytes": 3540
+      },
+      "640w.webp": {
+        "key": "media/images/2026/mca907b3ad75281f841747443/640w.webp",
+        "bytes": 4700
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/mca907b3ad75281f841747443/1280w.avif",
+        "bytes": 7686
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/mca907b3ad75281f841747443/1280w.webp",
+        "bytes": 11392
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/mca907b3ad75281f841747443/2560w.avif",
+        "bytes": 19007
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/mca907b3ad75281f841747443/2560w.webp",
+        "bytes": 32140
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Quatre monolithes de lumière, un par solution Afrinex",
+    "name": "vue-produits-1.jpg",
+    "createdAt": "2026-12-30T04:46:35.876Z"
+  },
+  "view-produits-2": {
+    "id": "ma5d55320da974f2c407624e9",
+    "type": "IMAGE",
+    "key": "media/images/2026/ma5d55320da974f2c407624e9/original.jpg",
+    "mime": "image/jpeg",
+    "bytes": 327284,
+    "width": 2560,
+    "height": 1440,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/ma5d55320da974f2c407624e9/640w.avif",
+        "bytes": 5233
+      },
+      "640w.webp": {
+        "key": "media/images/2026/ma5d55320da974f2c407624e9/640w.webp",
+        "bytes": 7420
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/ma5d55320da974f2c407624e9/1280w.avif",
+        "bytes": 11543
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/ma5d55320da974f2c407624e9/1280w.webp",
+        "bytes": 17448
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/ma5d55320da974f2c407624e9/2560w.avif",
+        "bytes": 29957
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/ma5d55320da974f2c407624e9/2560w.webp",
+        "bytes": 47820
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Quatre monolithes de lumière, un par solution Afrinex",
+    "name": "vue-produits-2.jpg",
+    "createdAt": "2026-12-30T04:46:55.794Z"
+  },
+  "model-impact": {
+    "id": "m3b7d6ab18f58e996e8bb1364",
+    "type": "MODEL3D",
+    "key": "media/models/m3b7d6ab18f58e996e8bb1364.glb",
+    "mime": "model/gltf-binary",
+    "bytes": 1798784,
+    "width": null,
+    "height": null,
+    "durationMs": null,
+    "variants": {},
+    "posterKey": null,
+    "meta": {
+      "triangles": 24902,
+      "textures": 0
+    },
+    "alt": "",
+    "name": "scene-impact.glb",
+    "createdAt": "2026-12-30T03:32:49.072Z"
+  },
+  "fallback-impact": {
+    "id": "me68ac9eb0ca6ed0caf4fdd6d",
+    "type": "IMAGE",
+    "key": "media/images/2026/me68ac9eb0ca6ed0caf4fdd6d/original.jpg",
+    "mime": "image/jpeg",
+    "bytes": 482760,
+    "width": 2560,
+    "height": 1440,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/me68ac9eb0ca6ed0caf4fdd6d/640w.avif",
+        "bytes": 12145
+      },
+      "640w.webp": {
+        "key": "media/images/2026/me68ac9eb0ca6ed0caf4fdd6d/640w.webp",
+        "bytes": 16050
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/me68ac9eb0ca6ed0caf4fdd6d/1280w.avif",
+        "bytes": 27460
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/me68ac9eb0ca6ed0caf4fdd6d/1280w.webp",
+        "bytes": 34500
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/me68ac9eb0ca6ed0caf4fdd6d/2560w.avif",
+        "bytes": 60030
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/me68ac9eb0ca6ed0caf4fdd6d/2560w.webp",
+        "bytes": 78578
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Une ville la nuit, toits et rues allumés",
+    "name": "scene-impact.jpg",
+    "createdAt": "2026-12-30T04:47:18.954Z"
+  },
+  "view-impact-1": {
+    "id": "mc482b565ac97153e3e79acd7",
+    "type": "IMAGE",
+    "key": "media/images/2026/mc482b565ac97153e3e79acd7/original.jpg",
+    "mime": "image/jpeg",
+    "bytes": 480047,
+    "width": 2560,
+    "height": 1440,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/mc482b565ac97153e3e79acd7/640w.avif",
+        "bytes": 11642
+      },
+      "640w.webp": {
+        "key": "media/images/2026/mc482b565ac97153e3e79acd7/640w.webp",
+        "bytes": 15204
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/mc482b565ac97153e3e79acd7/1280w.avif",
+        "bytes": 26439
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/mc482b565ac97153e3e79acd7/1280w.webp",
+        "bytes": 33370
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/mc482b565ac97153e3e79acd7/2560w.avif",
+        "bytes": 61075
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/mc482b565ac97153e3e79acd7/2560w.webp",
+        "bytes": 82640
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Une ville la nuit, toits et rues allumés",
+    "name": "vue-impact-1.jpg",
+    "createdAt": "2026-12-30T04:48:04.726Z"
+  },
+  "view-impact-2": {
+    "id": "mfef13d7c89c34a91f67328d2",
+    "type": "IMAGE",
+    "key": "media/images/2026/mfef13d7c89c34a91f67328d2/original.jpg",
+    "mime": "image/jpeg",
+    "bytes": 684907,
+    "width": 2560,
+    "height": 1440,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/mfef13d7c89c34a91f67328d2/640w.avif",
+        "bytes": 15649
+      },
+      "640w.webp": {
+        "key": "media/images/2026/mfef13d7c89c34a91f67328d2/640w.webp",
+        "bytes": 21396
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/mfef13d7c89c34a91f67328d2/1280w.avif",
+        "bytes": 36756
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/mfef13d7c89c34a91f67328d2/1280w.webp",
+        "bytes": 51338
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/mfef13d7c89c34a91f67328d2/2560w.avif",
+        "bytes": 89894
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/mfef13d7c89c34a91f67328d2/2560w.webp",
+        "bytes": 133554
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Une ville la nuit, toits et rues allumés",
+    "name": "vue-impact-2.jpg",
+    "createdAt": "2026-12-30T04:48:45.052Z"
+  },
+  "product-onecollect": {
+    "id": "m94542d919220780bf428eb74",
+    "type": "IMAGE",
+    "key": "media/images/2026/m94542d919220780bf428eb74/original.jpg",
+    "mime": "image/jpeg",
+    "bytes": 93526,
+    "width": 1600,
+    "height": 1200,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/m94542d919220780bf428eb74/640w.avif",
+        "bytes": 5460
+      },
+      "640w.webp": {
+        "key": "media/images/2026/m94542d919220780bf428eb74/640w.webp",
+        "bytes": 6696
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/m94542d919220780bf428eb74/1280w.avif",
+        "bytes": 12278
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/m94542d919220780bf428eb74/1280w.webp",
+        "bytes": 16226
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/m94542d919220780bf428eb74/2560w.avif",
+        "bytes": 17046
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/m94542d919220780bf428eb74/2560w.webp",
+        "bytes": 22722
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "OneCollect, une solution Afrinex",
+    "name": "produit-onecollect.jpg",
+    "createdAt": "2026-12-30T03:34:02.827Z"
+  },
+  "product-wizee": {
+    "id": "m5b0983bbdc9fcaf494684df0",
+    "type": "IMAGE",
+    "key": "media/images/2026/m5b0983bbdc9fcaf494684df0/original.jpg",
+    "mime": "image/jpeg",
+    "bytes": 99540,
+    "width": 1600,
+    "height": 1200,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/m5b0983bbdc9fcaf494684df0/640w.avif",
+        "bytes": 5642
+      },
+      "640w.webp": {
+        "key": "media/images/2026/m5b0983bbdc9fcaf494684df0/640w.webp",
+        "bytes": 7090
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/m5b0983bbdc9fcaf494684df0/1280w.avif",
+        "bytes": 12505
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/m5b0983bbdc9fcaf494684df0/1280w.webp",
+        "bytes": 16184
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/m5b0983bbdc9fcaf494684df0/2560w.avif",
+        "bytes": 16556
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/m5b0983bbdc9fcaf494684df0/2560w.webp",
+        "bytes": 22010
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Wizee, une solution Afrinex",
+    "name": "produit-wizee.jpg",
+    "createdAt": "2026-12-30T03:34:15.850Z"
+  },
+  "product-meneja": {
+    "id": "md10f87c35f6faf15a8e0b6e6",
+    "type": "IMAGE",
+    "key": "media/images/2026/md10f87c35f6faf15a8e0b6e6/original.jpg",
+    "mime": "image/jpeg",
+    "bytes": 90624,
+    "width": 1600,
+    "height": 1200,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/md10f87c35f6faf15a8e0b6e6/640w.avif",
+        "bytes": 5510
+      },
+      "640w.webp": {
+        "key": "media/images/2026/md10f87c35f6faf15a8e0b6e6/640w.webp",
+        "bytes": 6716
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/md10f87c35f6faf15a8e0b6e6/1280w.avif",
+        "bytes": 12278
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/md10f87c35f6faf15a8e0b6e6/1280w.webp",
+        "bytes": 16030
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/md10f87c35f6faf15a8e0b6e6/2560w.avif",
+        "bytes": 16597
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/md10f87c35f6faf15a8e0b6e6/2560w.webp",
+        "bytes": 21902
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Meneja, une solution Afrinex",
+    "name": "produit-meneja.jpg",
+    "createdAt": "2026-12-30T03:34:29.311Z"
+  },
+  "product-looma": {
+    "id": "m877f3f1b7198f3fd0e0ef745",
+    "type": "IMAGE",
+    "key": "media/images/2026/m877f3f1b7198f3fd0e0ef745/original.jpg",
+    "mime": "image/jpeg",
+    "bytes": 79345,
+    "width": 1600,
+    "height": 1200,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/m877f3f1b7198f3fd0e0ef745/640w.avif",
+        "bytes": 4547
+      },
+      "640w.webp": {
+        "key": "media/images/2026/m877f3f1b7198f3fd0e0ef745/640w.webp",
+        "bytes": 5374
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/m877f3f1b7198f3fd0e0ef745/1280w.avif",
+        "bytes": 10679
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/m877f3f1b7198f3fd0e0ef745/1280w.webp",
+        "bytes": 13186
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/m877f3f1b7198f3fd0e0ef745/2560w.avif",
+        "bytes": 14152
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/m877f3f1b7198f3fd0e0ef745/2560w.webp",
+        "bytes": 18676
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Looma, une solution Afrinex",
+    "name": "produit-looma.jpg",
+    "createdAt": "2026-12-30T03:34:42.572Z"
+  },
+  "logo-onecollect": {
+    "id": "mfc3ffcdb5b57033b31586790",
+    "type": "IMAGE",
+    "key": "media/images/2026/mfc3ffcdb5b57033b31586790/original.png",
+    "mime": "image/png",
+    "bytes": 16164,
+    "width": 1074,
+    "height": 240,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/mfc3ffcdb5b57033b31586790/640w.avif",
+        "bytes": 9871
+      },
+      "640w.webp": {
+        "key": "media/images/2026/mfc3ffcdb5b57033b31586790/640w.webp",
+        "bytes": 16440
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/mfc3ffcdb5b57033b31586790/1280w.avif",
+        "bytes": 10262
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/mfc3ffcdb5b57033b31586790/1280w.webp",
+        "bytes": 13956
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/mfc3ffcdb5b57033b31586790/2560w.avif",
+        "bytes": 10262
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/mfc3ffcdb5b57033b31586790/2560w.webp",
+        "bytes": 13956
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "",
+    "name": "logo-onecollect.png",
+    "createdAt": "2026-12-30T03:34:54.704Z"
+  },
+  "logo-wizee": {
+    "id": "me4c099e78109659d92a1a231",
+    "type": "IMAGE",
+    "key": "media/images/2026/me4c099e78109659d92a1a231/original.png",
+    "mime": "image/png",
+    "bytes": 19778,
+    "width": 585,
+    "height": 110,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/me4c099e78109659d92a1a231/640w.avif",
+        "bytes": 5181
+      },
+      "640w.webp": {
+        "key": "media/images/2026/me4c099e78109659d92a1a231/640w.webp",
+        "bytes": 7394
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/me4c099e78109659d92a1a231/1280w.avif",
+        "bytes": 5181
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/me4c099e78109659d92a1a231/1280w.webp",
+        "bytes": 7394
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/me4c099e78109659d92a1a231/2560w.avif",
+        "bytes": 5181
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/me4c099e78109659d92a1a231/2560w.webp",
+        "bytes": 7394
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "",
+    "name": "logo-wizee.png",
+    "createdAt": "2026-12-30T03:34:59.428Z"
+  },
+  "logo-meneja": {
+    "id": "mb4af7bd4f872935ff6381856",
+    "type": "IMAGE",
+    "key": "media/images/2026/mb4af7bd4f872935ff6381856/original.png",
+    "mime": "image/png",
+    "bytes": 67011,
+    "width": 1055,
+    "height": 240,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/mb4af7bd4f872935ff6381856/640w.avif",
+        "bytes": 13688
+      },
+      "640w.webp": {
+        "key": "media/images/2026/mb4af7bd4f872935ff6381856/640w.webp",
+        "bytes": 20482
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/mb4af7bd4f872935ff6381856/1280w.avif",
+        "bytes": 21304
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/mb4af7bd4f872935ff6381856/1280w.webp",
+        "bytes": 35186
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/mb4af7bd4f872935ff6381856/2560w.avif",
+        "bytes": 21304
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/mb4af7bd4f872935ff6381856/2560w.webp",
+        "bytes": 35186
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "",
+    "name": "logo-meneja.png",
+    "createdAt": "2026-12-30T03:35:01.221Z"
+  },
+  "logo-looma": {
+    "id": "m6f5ff60ae13ec217406fcc9a",
+    "type": "IMAGE",
+    "key": "media/images/2026/m6f5ff60ae13ec217406fcc9a/original.png",
+    "mime": "image/png",
+    "bytes": 42503,
+    "width": 814,
+    "height": 240,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/m6f5ff60ae13ec217406fcc9a/640w.avif",
+        "bytes": 7972
+      },
+      "640w.webp": {
+        "key": "media/images/2026/m6f5ff60ae13ec217406fcc9a/640w.webp",
+        "bytes": 13122
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/m6f5ff60ae13ec217406fcc9a/1280w.avif",
+        "bytes": 9087
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/m6f5ff60ae13ec217406fcc9a/1280w.webp",
+        "bytes": 15594
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/m6f5ff60ae13ec217406fcc9a/2560w.avif",
+        "bytes": 9087
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/m6f5ff60ae13ec217406fcc9a/2560w.webp",
+        "bytes": 15594
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "",
+    "name": "logo-looma.png",
+    "createdAt": "2026-12-30T03:35:07.225Z"
+  },
+  "logo-mtn": {
+    "id": "md4184aeea2bf6c1ff0de198e",
+    "type": "IMAGE",
+    "key": "media/images/2026/md4184aeea2bf6c1ff0de198e/original.png",
+    "mime": "image/png",
+    "bytes": 46565,
+    "width": 360,
+    "height": 240,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/md4184aeea2bf6c1ff0de198e/640w.avif",
+        "bytes": 6344
+      },
+      "640w.webp": {
+        "key": "media/images/2026/md4184aeea2bf6c1ff0de198e/640w.webp",
+        "bytes": 11904
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/md4184aeea2bf6c1ff0de198e/1280w.avif",
+        "bytes": 6344
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/md4184aeea2bf6c1ff0de198e/1280w.webp",
+        "bytes": 11904
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/md4184aeea2bf6c1ff0de198e/2560w.avif",
+        "bytes": 6344
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/md4184aeea2bf6c1ff0de198e/2560w.webp",
+        "bytes": 11904
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "",
+    "name": "logo-mtn.png",
+    "createdAt": "2026-12-30T03:35:10.108Z"
+  },
+  "logo-orange": {
+    "id": "m3c8eb96e7af3c08e5a2cc22e",
+    "type": "IMAGE",
+    "key": "media/images/2026/m3c8eb96e7af3c08e5a2cc22e/original.png",
+    "mime": "image/png",
+    "bytes": 23493,
+    "width": 1354,
+    "height": 240,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/m3c8eb96e7af3c08e5a2cc22e/640w.avif",
+        "bytes": 5679
+      },
+      "640w.webp": {
+        "key": "media/images/2026/m3c8eb96e7af3c08e5a2cc22e/640w.webp",
+        "bytes": 9206
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/m3c8eb96e7af3c08e5a2cc22e/1280w.avif",
+        "bytes": 12005
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/m3c8eb96e7af3c08e5a2cc22e/1280w.webp",
+        "bytes": 21330
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/m3c8eb96e7af3c08e5a2cc22e/2560w.avif",
+        "bytes": 11260
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/m3c8eb96e7af3c08e5a2cc22e/2560w.webp",
+        "bytes": 14414
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "",
+    "name": "logo-orange.png",
+    "createdAt": "2026-12-30T04:07:34.303Z"
+  },
+  "key-hero": {
+    "id": "m6b9ede3f29b4c4387b07b03e",
+    "type": "IMAGE",
+    "key": "media/images/2026/m6b9ede3f29b4c4387b07b03e/original.jpg",
+    "mime": "image/jpeg",
+    "bytes": 377608,
+    "width": 2560,
+    "height": 1440,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/m6b9ede3f29b4c4387b07b03e/640w.avif",
+        "bytes": 7928
+      },
+      "640w.webp": {
+        "key": "media/images/2026/m6b9ede3f29b4c4387b07b03e/640w.webp",
+        "bytes": 9096
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/m6b9ede3f29b4c4387b07b03e/1280w.avif",
+        "bytes": 18274
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/m6b9ede3f29b4c4387b07b03e/1280w.webp",
+        "bytes": 22498
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/m6b9ede3f29b4c4387b07b03e/2560w.avif",
+        "bytes": 45255
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/m6b9ede3f29b4c4387b07b03e/2560w.webp",
+        "bytes": 61148
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Le relief camerounais relié à une constellation d’entreprises",
+    "name": "plan-film-afrinex.jpg",
+    "createdAt": "2026-12-30T03:35:14.677Z"
+  },
+  "key-suite": {
+    "id": "me399c5a37e32b37e6f8a7877",
+    "type": "IMAGE",
+    "key": "media/images/2026/me399c5a37e32b37e6f8a7877/original.jpg",
+    "mime": "image/jpeg",
+    "bytes": 428494,
+    "width": 2560,
+    "height": 1440,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/me399c5a37e32b37e6f8a7877/640w.avif",
+        "bytes": 9275
+      },
+      "640w.webp": {
+        "key": "media/images/2026/me399c5a37e32b37e6f8a7877/640w.webp",
+        "bytes": 11818
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/me399c5a37e32b37e6f8a7877/1280w.avif",
+        "bytes": 21463
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/me399c5a37e32b37e6f8a7877/1280w.webp",
+        "bytes": 27076
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/me399c5a37e32b37e6f8a7877/2560w.avif",
+        "bytes": 47549
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/me399c5a37e32b37e6f8a7877/2560w.webp",
+        "bytes": 67228
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Les quatre solutions Afrinex au cœur d’une ville qui s’allume",
+    "name": "plan-film-suite.jpg",
+    "createdAt": "2026-12-30T03:35:31.973Z"
+  },
+  "og": {
+    "id": "mae1d1d80b52696c48ca1baae",
+    "type": "IMAGE",
+    "key": "media/images/2026/mae1d1d80b52696c48ca1baae/original.jpg",
+    "mime": "image/jpeg",
+    "bytes": 151466,
+    "width": 1200,
+    "height": 630,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/mae1d1d80b52696c48ca1baae/640w.avif",
+        "bytes": 10179
+      },
+      "640w.webp": {
+        "key": "media/images/2026/mae1d1d80b52696c48ca1baae/640w.webp",
+        "bytes": 12856
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/mae1d1d80b52696c48ca1baae/1280w.avif",
+        "bytes": 25621
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/mae1d1d80b52696c48ca1baae/1280w.webp",
+        "bytes": 37908
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/mae1d1d80b52696c48ca1baae/2560w.avif",
+        "bytes": 25621
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/mae1d1d80b52696c48ca1baae/2560w.webp",
+        "bytes": 37908
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Afrinex",
+    "name": "partage-afrinex.jpg",
+    "createdAt": "2026-12-30T03:35:51.656Z"
+  },
+  "project-onecollect": {
+    "id": "m7110a330743a96303c171304",
+    "type": "IMAGE",
+    "key": "media/images/2026/m7110a330743a96303c171304/original.png",
+    "mime": "image/png",
+    "bytes": 315175,
+    "width": 1920,
+    "height": 1080,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/m7110a330743a96303c171304/640w.avif",
+        "bytes": 9813
+      },
+      "640w.webp": {
+        "key": "media/images/2026/m7110a330743a96303c171304/640w.webp",
+        "bytes": 13676
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/m7110a330743a96303c171304/1280w.avif",
+        "bytes": 27077
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/m7110a330743a96303c171304/1280w.webp",
+        "bytes": 37398
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/m7110a330743a96303c171304/2560w.avif",
+        "bytes": 48878
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/m7110a330743a96303c171304/2560w.webp",
+        "bytes": 66062
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Site OneCollect",
+    "name": "projet-onecollect.png",
+    "createdAt": "2026-12-30T03:36:00.026Z"
+  },
+  "project-meneja": {
+    "id": "mc70e24b0013ee06afcac79a2",
+    "type": "IMAGE",
+    "key": "media/images/2026/mc70e24b0013ee06afcac79a2/original.png",
+    "mime": "image/png",
+    "bytes": 413324,
+    "width": 1920,
+    "height": 1080,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/mc70e24b0013ee06afcac79a2/640w.avif",
+        "bytes": 5518
+      },
+      "640w.webp": {
+        "key": "media/images/2026/mc70e24b0013ee06afcac79a2/640w.webp",
+        "bytes": 6458
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/mc70e24b0013ee06afcac79a2/1280w.avif",
+        "bytes": 17662
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/mc70e24b0013ee06afcac79a2/1280w.webp",
+        "bytes": 20678
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/mc70e24b0013ee06afcac79a2/2560w.avif",
+        "bytes": 36752
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/mc70e24b0013ee06afcac79a2/2560w.webp",
+        "bytes": 40868
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Site Meneja",
+    "name": "projet-meneja.png",
+    "createdAt": "2026-12-30T03:36:12.516Z"
+  },
+  "photo-celebration": {
+    "id": "m0ffe17f71667acaac832fc97",
+    "type": "IMAGE",
+    "key": "media/images/2026/m0ffe17f71667acaac832fc97/original.jpg",
+    "mime": "image/jpeg",
+    "bytes": 379981,
+    "width": 2000,
+    "height": 1200,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/m0ffe17f71667acaac832fc97/640w.avif",
+        "bytes": 28342
+      },
+      "640w.webp": {
+        "key": "media/images/2026/m0ffe17f71667acaac832fc97/640w.webp",
+        "bytes": 46166
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/m0ffe17f71667acaac832fc97/1280w.avif",
+        "bytes": 89512
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/m0ffe17f71667acaac832fc97/1280w.webp",
+        "bytes": 146346
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/m0ffe17f71667acaac832fc97/2560w.avif",
+        "bytes": 183157
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/m0ffe17f71667acaac832fc97/2560w.webp",
+        "bytes": 278200
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Une famille camerounaise réunie pour une célébration",
+    "name": "celebration.jpg",
+    "createdAt": "2026-12-30T03:36:22.436Z"
+  },
+  "photo-danse": {
+    "id": "mfcd2839fa0f60c542e00d070",
+    "type": "IMAGE",
+    "key": "media/images/2026/mfcd2839fa0f60c542e00d070/original.jpg",
+    "mime": "image/jpeg",
+    "bytes": 290093,
+    "width": 2000,
+    "height": 1200,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/mfcd2839fa0f60c542e00d070/640w.avif",
+        "bytes": 27258
+      },
+      "640w.webp": {
+        "key": "media/images/2026/mfcd2839fa0f60c542e00d070/640w.webp",
+        "bytes": 42870
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/mfcd2839fa0f60c542e00d070/1280w.avif",
+        "bytes": 68658
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/mfcd2839fa0f60c542e00d070/1280w.webp",
+        "bytes": 104532
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/mfcd2839fa0f60c542e00d070/2560w.avif",
+        "bytes": 127699
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/mfcd2839fa0f60c542e00d070/2560w.webp",
+        "bytes": 177918
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Une soirée de gala, danse en tenue traditionnelle",
+    "name": "gala.jpg",
+    "createdAt": "2026-12-30T03:36:44.624Z"
+  },
+  "photo-famille": {
+    "id": "mb4dae8bc98033a6142d507f7",
+    "type": "IMAGE",
+    "key": "media/images/2026/mb4dae8bc98033a6142d507f7/original.jpg",
+    "mime": "image/jpeg",
+    "bytes": 294813,
+    "width": 2000,
+    "height": 1200,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/mb4dae8bc98033a6142d507f7/640w.avif",
+        "bytes": 28137
+      },
+      "640w.webp": {
+        "key": "media/images/2026/mb4dae8bc98033a6142d507f7/640w.webp",
+        "bytes": 44790
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/mb4dae8bc98033a6142d507f7/1280w.avif",
+        "bytes": 73325
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/mb4dae8bc98033a6142d507f7/1280w.webp",
+        "bytes": 110610
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/mb4dae8bc98033a6142d507f7/2560w.avif",
+        "bytes": 135010
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/mb4dae8bc98033a6142d507f7/2560w.webp",
+        "bytes": 187098
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Une grande famille réunie en plein air",
+    "name": "famille.jpg",
+    "createdAt": "2026-12-30T03:37:11.355Z"
+  },
+  "photo-communaute": {
+    "id": "m34b701ff5daaf09e8db98078",
+    "type": "IMAGE",
+    "key": "media/images/2026/m34b701ff5daaf09e8db98078/original.jpg",
+    "mime": "image/jpeg",
+    "bytes": 197160,
+    "width": 1200,
+    "height": 1500,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/m34b701ff5daaf09e8db98078/640w.avif",
+        "bytes": 37558
+      },
+      "640w.webp": {
+        "key": "media/images/2026/m34b701ff5daaf09e8db98078/640w.webp",
+        "bytes": 59134
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/m34b701ff5daaf09e8db98078/1280w.avif",
+        "bytes": 92203
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/m34b701ff5daaf09e8db98078/1280w.webp",
+        "bytes": 139448
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/m34b701ff5daaf09e8db98078/2560w.avif",
+        "bytes": 92203
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/m34b701ff5daaf09e8db98078/2560w.webp",
+        "bytes": 139448
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Un père et son enfant, sourires partagés",
+    "name": "communaute.jpg",
+    "createdAt": "2026-12-30T03:37:32.393Z"
+  },
+  "photo-ecole": {
+    "id": "m93a18f223f3486a0694e1521",
+    "type": "IMAGE",
+    "key": "media/images/2026/m93a18f223f3486a0694e1521/original.jpg",
+    "mime": "image/jpeg",
+    "bytes": 160960,
+    "width": 1200,
+    "height": 1500,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/m93a18f223f3486a0694e1521/640w.avif",
+        "bytes": 25416
+      },
+      "640w.webp": {
+        "key": "media/images/2026/m93a18f223f3486a0694e1521/640w.webp",
+        "bytes": 37360
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/m93a18f223f3486a0694e1521/1280w.avif",
+        "bytes": 85519
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/m93a18f223f3486a0694e1521/1280w.webp",
+        "bytes": 95568
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/m93a18f223f3486a0694e1521/2560w.avif",
+        "bytes": 85519
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/m93a18f223f3486a0694e1521/2560w.webp",
+        "bytes": 95568
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Une écolière en classe",
+    "name": "ecole.jpg",
+    "createdAt": "2026-12-30T03:38:01.680Z"
+  },
+  "photo-fete": {
+    "id": "m810bd599cc58acc9b0c6a324",
+    "type": "IMAGE",
+    "key": "media/images/2026/m810bd599cc58acc9b0c6a324/original.jpg",
+    "mime": "image/jpeg",
+    "bytes": 208737,
+    "width": 1200,
+    "height": 1500,
+    "durationMs": null,
+    "variants": {
+      "640w.avif": {
+        "key": "media/images/2026/m810bd599cc58acc9b0c6a324/640w.avif",
+        "bytes": 40118
+      },
+      "640w.webp": {
+        "key": "media/images/2026/m810bd599cc58acc9b0c6a324/640w.webp",
+        "bytes": 62138
+      },
+      "1280w.avif": {
+        "key": "media/images/2026/m810bd599cc58acc9b0c6a324/1280w.avif",
+        "bytes": 104959
+      },
+      "1280w.webp": {
+        "key": "media/images/2026/m810bd599cc58acc9b0c6a324/1280w.webp",
+        "bytes": 149158
+      },
+      "2560w.avif": {
+        "key": "media/images/2026/m810bd599cc58acc9b0c6a324/2560w.avif",
+        "bytes": 104959
+      },
+      "2560w.webp": {
+        "key": "media/images/2026/m810bd599cc58acc9b0c6a324/2560w.webp",
+        "bytes": 149158
+      }
+    },
+    "posterKey": null,
+    "meta": null,
+    "alt": "Une mariée en parure traditionnelle",
+    "name": "fete.jpg",
+    "createdAt": "2026-12-30T03:38:21.676Z"
+  },
+  "film-hero": {
+    "id": "m076ab1bd9f842707efce7443",
+    "type": "VIDEO",
+    "key": "media/videos/2026/m076ab1bd9f842707efce7443/desktop.mp4",
+    "mime": "video/mp4",
+    "bytes": 7514361,
+    "width": 3840,
+    "height": 2160,
+    "durationMs": 12000,
+    "variants": {
+      "desktop": {
+        "key": "media/videos/2026/m076ab1bd9f842707efce7443/desktop.mp4",
+        "bytes": 7514361
+      },
+      "mobile": {
+        "key": "media/videos/2026/m076ab1bd9f842707efce7443/mobile.mp4",
+        "bytes": 2527131
+      },
+      "poster": {
+        "key": "media/videos/2026/m076ab1bd9f842707efce7443/poster.webp",
+        "bytes": 30898
+      }
+    },
+    "posterKey": "media/videos/2026/m076ab1bd9f842707efce7443/poster.webp",
+    "meta": null,
+    "alt": "Film Afrinex : du relief camerounais au réseau numérique",
+    "name": "film-afrinex-4k.mp4",
+    "createdAt": "2026-12-30T03:38:47.248Z"
+  },
+  "film-suite": {
+    "id": "m1eda85c1d3bb231c4c15e757",
+    "type": "VIDEO",
+    "key": "media/videos/2026/m1eda85c1d3bb231c4c15e757/desktop.mp4",
+    "mime": "video/mp4",
+    "bytes": 6866295,
+    "width": 3840,
+    "height": 2160,
+    "durationMs": 12000,
+    "variants": {
+      "desktop": {
+        "key": "media/videos/2026/m1eda85c1d3bb231c4c15e757/desktop.mp4",
+        "bytes": 6866295
+      },
+      "mobile": {
+        "key": "media/videos/2026/m1eda85c1d3bb231c4c15e757/mobile.mp4",
+        "bytes": 1921043
+      },
+      "poster": {
+        "key": "media/videos/2026/m1eda85c1d3bb231c4c15e757/poster.webp",
+        "bytes": 95734
+      }
+    },
+    "posterKey": "media/videos/2026/m1eda85c1d3bb231c4c15e757/poster.webp",
+    "meta": null,
+    "alt": "Film : la suite de solutions Afrinex",
+    "name": "film-suite-4k.mp4",
+    "createdAt": "2026-12-30T03:38:48.484Z"
+  }
+}

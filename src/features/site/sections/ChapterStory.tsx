@@ -261,7 +261,8 @@ function PinnedStory({ id, chapters, media }: Props) {
                 <span className="display text-[34vw] leading-none text-foreground/[0.06] select-none md:text-[22vw]">{pad(c.data.index ?? i + 1)}</span>
               </div>
               <div data-layer="front" className="relative flex h-full items-end will-change-transform">
-                <div className="mx-auto w-full max-w-7xl px-5 pb-[14svh] md:px-10 min-[900px]:pl-40">
+                {/* `pl-40!` : la variante arbitraire min-[900px] est émise avant `md:` et perdait contre `md:px-10` (texte sous le rail). */}
+                <div className="mx-auto w-full max-w-7xl px-5 pb-[14svh] md:px-10 min-[900px]:pl-40!">
                   <p className="mb-6 flex items-baseline gap-4">
                     <span className="display text-display-md text-accent-text md:text-display-lg">{pad(c.data.index ?? i + 1)}</span>
                     <span className="eyebrow">{c.data.label}</span>
